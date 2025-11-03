@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'auth_gate.dart';
+import 'services/auth_gate.dart';
 import 'package:provider/provider.dart';
-import 'home_provider.dart';
-import 'auth_provider.dart';
+import 'services/home_provider.dart';
+import 'services/auth_provider.dart';
 import 'package:timezone/data/latest.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 import 'package:google_fonts/google_fonts.dart';

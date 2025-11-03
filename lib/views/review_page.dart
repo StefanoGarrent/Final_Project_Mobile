@@ -2,10 +2,10 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:geolocator/geolocator.dart';
-import 'auth_provider.dart';
-import 'home_provider.dart';
-import 'models.dart';
-import 'notification_service.dart';
+import '../services/auth_provider.dart';
+import '../services/home_provider.dart';
+import '../models/models.dart';
+import '../services/notification_service.dart';
 
 class ReviewPage extends StatefulWidget {
   final List<CartItem> itemsToReview;

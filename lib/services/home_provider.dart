@@ -3,8 +3,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'api_service.dart';
-import 'models/product.dart';
-import 'models/exchange_rate.dart';
+import '../models/product.dart';
+import '../models/exchange_rate.dart';
 
 import 'package:geolocator/geolocator.dart';
 import 'package:geocoding/geocoding.dart';

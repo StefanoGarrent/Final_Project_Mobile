@@ -1,7 +1,7 @@
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
-import 'models/app_user.dart';
-import 'models.dart'; 
+import '../models/app_user.dart';
+import '../models/models.dart'; 
 
 class DatabaseHelper {
   DatabaseHelper._privateConstructor();

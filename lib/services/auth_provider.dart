@@ -4,9 +4,9 @@ import 'package:sqflite/sqflite.dart';
 import 'package:uuid/uuid.dart';
 
 import 'database_helper.dart';
-import 'models/app_user.dart';
-import 'models/product.dart';
-import 'models.dart'; 
+import '../models/app_user.dart';
+import '../models/product.dart';
+import '../models/models.dart'; 
 import 'notification_service.dart';
 
 class AuthProvider with ChangeNotifier {

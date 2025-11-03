@@ -3,9 +3,9 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 import 'package:path_provider/path_provider.dart';
-import 'auth_provider.dart';
+import '../services/auth_provider.dart';
 import 'order_list_page.dart';
-import 'models/app_user.dart';
+import '../models/app_user.dart';
 
 class ProfilePage extends StatefulWidget {
   const ProfilePage({super.key});

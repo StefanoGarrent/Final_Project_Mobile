@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'auth_provider.dart';
-import 'main_shell.dart';
-import 'login_page.dart';
+import '../views/main_shell.dart';
+import '../views/login_page.dart';
 import 'notification_service.dart'; 
 
 class AuthGate extends StatefulWidget {

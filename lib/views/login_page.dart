@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'auth_provider.dart';
+import '../services/auth_provider.dart';
 import 'register_page.dart';
 
 class LoginPage extends StatefulWidget {

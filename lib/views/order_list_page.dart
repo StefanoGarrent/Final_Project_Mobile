@@ -3,10 +3,10 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
-import 'auth_provider.dart';
-import 'home_provider.dart';
+import '../services/auth_provider.dart';
+import '../services/home_provider.dart';
 import 'order_detail_page.dart';
-import 'models.dart';
+import '../models/models.dart';
 
 class OrderListPage extends StatelessWidget {
   const OrderListPage({super.key});

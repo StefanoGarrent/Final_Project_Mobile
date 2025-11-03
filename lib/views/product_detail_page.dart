@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'home_provider.dart';
-import 'auth_provider.dart';
-import 'models/product.dart';
+import '../services/home_provider.dart';
+import '../services/auth_provider.dart';
+import '../models/product.dart';
 
 class ProductDetailPage extends StatefulWidget {
   final Product product;

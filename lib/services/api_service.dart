@@ -1,6 +1,6 @@
 import 'package:dio/dio.dart';
-import 'models/product.dart';
-import 'models/exchange_rate.dart';
+import '../models/product.dart';
+import '../models/exchange_rate.dart';
 
 class ApiService {
   final Dio _dio = Dio();

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'auth_provider.dart';
-import 'home_provider.dart';
-import 'models.dart'; 
+import '../services/auth_provider.dart';
+import '../services/home_provider.dart';
+import '../models/models.dart'; 
 import 'review_page.dart'; 
 
 class CartPage extends StatefulWidget {

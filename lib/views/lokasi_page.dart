@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'time_helper.dart';
+import '../services/time_helper.dart';
 
 class StoreLocation {
   final String name;

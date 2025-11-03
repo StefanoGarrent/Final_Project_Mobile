@@ -3,9 +3,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
-import 'home_provider.dart';
-import 'auth_provider.dart';
-import 'models/product.dart';
+import '../services/home_provider.dart';
+import '../services/auth_provider.dart';
+import '../models/product.dart';
 import 'product_detail_page.dart';
 import 'lokasi_page.dart';
 import 'main_shell.dart';
